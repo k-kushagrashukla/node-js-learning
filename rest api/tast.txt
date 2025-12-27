@@ -1,0 +1,15 @@
+REST API -JSON
+
+GET/api/users-lst all users
+
+Get/api/users/1-get the user with ID 1
+GET/api/users/2=get the user with ID 2
+# dynamic path parameter
+GET/api/users/:id - ye aise hi hoga for diiferrent users other wise not possible 
+
+POST/api/users-create new user
+
+PATCH/api/users/id-Edit the user with ID 1
+
+DELET/api/users/1-Delete the user with ID 1
+
